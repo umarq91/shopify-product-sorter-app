@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(shopify version:*)",
+      "Bash(node --version:*)",
+      "Bash(npm:*)",
+      "Bash(git clone:*)",
+      "Bash(find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.claude' ! -name '.env' -exec rm -rf {} +)",
+      "Bash(npx prisma generate:*)",
+      "Bash(npx prisma migrate dev:*)"
+    ]
+  }
+}
